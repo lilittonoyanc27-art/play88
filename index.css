@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Noto+Sans+Armenian:wght@400;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Fredoka", "Noto Sans Armenian", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fredoka", "Noto Sans Armenian", sans-serif;
+  
+  --color-game-yellow: #FFD93D;
+  --color-game-orange: #FF8400;
+  --color-game-pink: #FF6B6B;
+  --color-game-green: #6BCB77;
+  --color-game-blue: #4D96FF;
+}
+
+@layer base {
+  body {
+    @apply bg-game-blue text-white font-sans antialiased overflow-x-hidden;
+  }
+}
+
+.card-bounce {
+  @apply bg-white text-slate-800 rounded-[40px] shadow-[0_15px_0_0_rgba(0,0,0,0.1)] transition-all;
+}
+
+.btn-game {
+  @apply px-8 py-4 rounded-full font-black text-2xl uppercase tracking-wider transition-all transform active:scale-95 shadow-[0_10px_0_0_rgba(0,0,0,0.1)];
+}
+
+.btn-primary {
+  @apply px-8 py-4 rounded-full font-black text-2xl uppercase tracking-wider transition-all transform active:scale-95 shadow-[0_10px_0_0_rgba(0,0,0,0.1)] bg-game-orange text-white hover:bg-game-orange/90;
+}
